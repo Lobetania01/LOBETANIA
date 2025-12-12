@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Profile</title>
+    <script src="script.js" defer></script> 
+</head>
+<body>
+
+<button id="themeBtn">Toggle Dark Mode</button>
+
+<div>
+    <h2>
+        <a href="#home">Home</a> |
+        <a href="#about">About Me</a> |
+        <a href="#skills">Skills</a>
+    </h2>
+</div>
+ 
+<hr>
+ 
+<table width="100%" cellpadding="15" cellspacing="0" border="0">
+    <tr>
+        <td width="35%" valign="top">
+            <div id="home">
+                <img
+                    src="https://placehold.co/150x150/007bff/ffffff?text=Lorenz+C."
+                    alt="Profile Image"
+                    width="150" height="150"
+                    id="profileImg"> <br><br>
+                
+                <h1><b>Lorenz Ivan C. Lobetania</b></h1>
+                
+                <span id="jobTitle">BS Information Technology Student</span> 
+                <button id="editJobBtn">Edit Title</button> 
+            </div>
+            
+            <hr>
+            
+            <div>
+                <h3>Contact</h3>
+                <p><b>Email:</b> lorenzivan889@gmail.com</p>
+                <p><b>Mobile:</b> 09361744854</p>
+            </div>
+            
+            <hr>
+            
+            <div id="skillsSection"> 
+                <h3>Skills</h3>
+                <dl>
+                    <dt><b>Frontend</b></dt>
+                    <dd>Basic Cooking</dd>
+                    <dd>Budgeting</dd>
+                    <dd>Self-control</dd>
+                    
+                    <dt><b>Backend</b></dt>
+                    <dd>Python (Basics)</dd>
+                    
+                    <dt><b>Tools</b></dt>
+                    <dd>Git/GitHub</dd>
+                    <dd>VS Code</dd>
+                    <dd>Chrome</dd>
+                </dl>
+            </div>
+            <button id="toggleSkillsBtn">Hide Skills</button>
+        </td>
+        
+        <td width="65%" valign="top">
+            <div id="about">
+                <h2>About Me</h2>
+                <p id="greetingMessage" style="font-weight: bold; color: teal;"></p> 
+                <p>
+                    I am an IT student currently focusing on my core courses, especially Web Programming. I'm actively working to improve my skills in fundamental web technologies like HTML and JavaScript. I enjoy the process of learning how to build and structure a basic website. My goal is to build a solid foundation in software and technology, and I am committed to putting in the effort needed to graduate and find a decent job in the IT field.
+                </p>
+                <br>
+                <h2>Experience & Achievements</h2>
+                <dl>
+                    <dt><b>Best In Work Immersion</b></dt>
+                    <dd>The Best in Work Immersion Award is presented to the senior high school student who demonstrates exceptional performance, professionalism, and skill application during their Work Immersion Program</dd>
+                </dl>
+            </div>
+            
+            <hr>
+            
+            <div>
+                <h2>Message Me</h2>
+                <form onsubmit="return validateForm()">
+                    
+                    <p>
+                        Name:<br>
+                        <input type="text" id="nameField" size="40"> 
+                    </p>
+                    
+                    <p>
+                        Email:<br>
+                        <input type="email" id="emailField" size="40"> 
+                    </p>
+                    
+                    <p>
+                        Message:<br>
+                        <textarea id="msgBox" rows="5" cols="40" maxlength="200"></textarea> 
+                        <p>Characters left: <span id="counter">200</span></p> </p>
+                    
+                    <p>
+                        <input type="submit" value="Send Message"> 
+                    </p>
+                </form>
+            </div>
+        </td>
+    </tr>
+</table>
+ 
+<hr>
+ 
+<div>
+    <p><center><b>WebProg - Web Programming 2025</b></center></p>
+    <p><center>Today's Date: <span id="dateDisplay"></span></center></p> 
+</div>
+ 
+</body>
+</html>
